@@ -6,7 +6,7 @@ Business Insights 360 is an end-to-end business intelligence dashboard built to 
 
 This project helps stakeholders make data-driven decisions by consolidating key metrics such as Net Sales, Gross Margin, Profitability, Forecast Accuracy, and Market Performance into interactive dashboards.
 
-** 🎯 Business Objectives:**
+**🎯 Business Objectives:**
 
 ➤Provide a single source of truth for business performance
 
